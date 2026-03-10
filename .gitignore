@@ -1,0 +1,22 @@
+# Arquivos de ambiente (NUNCA commitar!)
+.env
+.env.local
+.env.*.local
+
+# Dependências
+/vendor/
+node_modules/
+
+# Cache e logs
+/composer.lock
+package-lock.json
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Sistema
+.DS_Store
+Thumbs.db

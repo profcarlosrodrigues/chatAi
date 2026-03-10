@@ -1,0 +1,9 @@
+{
+    "name": "tutor-python/chat-app",
+    "description": "Aplicativo de chat para tutoria de Python usando OpenAI",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "vlucas/phpdotenv": "^5.5"
+    }
+}
